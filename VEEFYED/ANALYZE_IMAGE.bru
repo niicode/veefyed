@@ -1,0 +1,15 @@
+meta {
+  name: ANALYZE_IMAGE
+  type: http
+  seq: 2
+}
+
+post {
+  url: http://127.0.0.1:8000/analyze
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}
